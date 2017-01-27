@@ -1,0 +1,1 @@
+A user manual for conservators is in development. The first version should be available in spring 2017.
