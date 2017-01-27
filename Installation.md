@@ -1,0 +1,1 @@
+Current installation information for ACORN is in the [Readme](https://github.com/harvard-library/acorn/blob/master/README.md).
