@@ -1,8 +1,8 @@
 ACORN code structure
 
-ACORN is a PHP application that utilizes the [Zend Framework](https://framework.zend.com/manual/1.11/en/manual.html) and the Yahoo User Interface (YUI). It follows the PHP Guidelines and MySQL Guidelines.
+ACORN is a PHP application that utilizes the [Zend Framework](https://framework.zend.com/manual/1.11/en/manual.html) and the [Yahoo User Interface](http://yuilibrary.com/) (YUI).
 
-Zend version: 1.12.20 - there is no guarantee that it will work with later versions of the framework.
+Zend version: [1.12.20](https://framework.zend.com/manual/1.11/en/manual.html) - there is no guarantee that it will work with later versions of the framework.
 
 Zend API: http://framework.zend.com/apidoc/core/
 
