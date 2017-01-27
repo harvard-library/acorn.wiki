@@ -1,6 +1,6 @@
 ## What is ACORN?
 
-ACORN (A Conservation Records Network) is a database for preservation documentation to be used by conservators of artistic and historic materials.
+ACORN (A Conservation Records Network) is a workflow management system and database for preservation documentation to be used by conservators of artistic and historic materials. It has been in use by Harvard University conservators since 2009.
 
 There are four major tasks that ACORN can perform. They are:
 
