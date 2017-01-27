@@ -6,7 +6,7 @@ Zend API: http://framework.zend.com/apidoc/core/
 
 YUI version 2.8.2: http://developer.yahoo.com/yui/download/
 
-The directory structure was described in a different section. Here you will find more details on what each directory contains.
+The directory structure is described [here](https://github.com/harvard-library/acorn/wiki/Directory-Structure-and-Configuration-Files). Below you will find more details on what each directory contains.
 
     application (MVC)
         .htaccess - Rewrite to public/index.php
