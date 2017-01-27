@@ -15,7 +15,7 @@ ACORN runs on a LAMP stack, using Linux as the operating system, Apache as the w
 
 ### History of ACORN Development
 
-ACORN was designed and developed by the [Weissman Preservation Center](http://library.harvard.edu/preservation-services) in collaboration with the [Library Technology Services group](http://library.harvard.edu/lts) at Harvard University. The first version of ACORN was a desktop application, developed in Visual Basic. Design of a web-based version began in 2008, and the first release of the new application was in 2009 for use by the Weissman conservation staff. Feedback from the Weissman conservation staff lead to improvements in archived treatment documentation, integration with Harvard's digital repository to upload images of conservation treatments, and other enhancements.
+ACORN was designed and developed by the [Weissman Preservation Center](http://library.harvard.edu/preservation-services) in collaboration with the [Library Technology Services group](http://library.harvard.edu/lts) at Harvard University. The first version of ACORN was a desktop application, developed in Visual Basic. Design of a web-based version began in 2008, and the first release of the new application was in 2009 for use by Weissman conservation staff. Feedback from the Weissman staff lead to improvements in archived treatment documentation, integration with Harvard's digital repository to upload images of conservation treatments, and other enhancements.
 
 The open source version of ACORN was released on github in February 2017. It removes all dependencies on Harvard specific systems, including an abstraction layer for the digital repository interface.
 
