@@ -1,5 +1,4 @@
 # Directory Structure
-acorn.lib.harvard.edu
 
     /home/acorn/prod/
         application/default (MVC)
