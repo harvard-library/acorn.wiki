@@ -2,7 +2,7 @@
 
 Zend version: [1.12.20](https://framework.zend.com/manual/1.11/en/manual.html) - there is no guarantee that it will work with later versions of the framework.
 
-Zend API: http://framework.zend.com/apidoc/core/
+Zend API: https://framework.zend.com/docs/api/zf1
 
 YUI version 2.8.2: http://developer.yahoo.com/yui/download/
 
@@ -35,10 +35,6 @@ The directory structure is described [here](https://github.com/harvard-library/a
 
     public (css, js, images) - Holds the images, css, and js files as well as the bootstrap initializer file.
         .htaccess - Rewrites to index.php
-        drsstagingfiles - The location of the drs1 and drs2 batches to be sent to the DRS
-            .htaccess - Rewrite rule off so reports can be viewed
-        DRSLoadReportScript.php - Command-line script to get the reports from the dropbox, update the necessary File DB information from the DRS Load Reports and then call the staging directory cleanup methods.
-        DRSTransferScript.php - Command-line script to send all prepared batches to the DRS.
         userfiles - The location in which non-image user files are stored
             .htaccess - Rewrite rule off so reports can be viewed
         userreports - The location in which the user reports are generated. NOTE: This directory should have group = apache and group should have rwx access.
