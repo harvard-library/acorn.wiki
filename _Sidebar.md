@@ -9,3 +9,4 @@ Configuration
 
 User Documentation
 - [[User Manual|User Manual]]
+- [User Manual](https://github.com/harvard-library/acorn/blob/acorn_opensource/ACORN_User_Manual.pdf)
